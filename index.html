@@ -34,8 +34,9 @@
 <div class="two-col"><label>კატეგორია *<select name="category" id="formCategory" required><option value="">აირჩიე კატეგორია</option></select></label><label>ფასი (₾)<input name="price" type="number" min="0" placeholder="მაგ. 300"></label></div>
 <label>აღწერა *<textarea name="description" required rows="3" maxlength="1200" placeholder="მიუთითე მნიშვნელოვანი დეტალები..."></textarea></label>
 <div class="two-col"><label>მდებარეობა *<select name="location" required><option value="">აირჩიე</option><option>ქობულეთი</option><option>ბათუმი</option><option>სხვა</option></select></label><label>ტელეფონი *<input name="phone" required type="tel" placeholder="+995 5XX XX XX XX"></label></div>
-<label>ფოტო <span class="optional">არასავალდებულო</span><input id="photoInput" type="file" accept="image/*"><small class="hint">სატესტო ვერსიაში ფოტო მხოლოდ ამ ბრაუზერში ინახება (900 KB-მდე).</small></label><div id="photoPreview" class="photo-preview"></div>
+<label>ფოტო <span class="optional">არასავალდებულო</span><input id="photoInput" type="file" accept="image/*"><small class="hint">ფოტო აიტვირთება და ყველასთვის ჩანს (5 MB-მდე).</small></label><div id="photoPreview" class="photo-preview"></div>
 <button class="button full" type="submit">დაამატე განცხადება <b>→</b></button><p id="formMessage" class="message" role="status"></p></form></section>
 </main>
 <footer><a class="logo footer-logo" href="index.html"><span class="logo-icon">K</span><span>KOBULETI<span class="blue">INFO</span><small>.GE</small></span></a><div><a href="index.html">განცხადებები</a><a href="services.html">მომსახურების მაძიებლები</a><a href="#realestate">უძრავი ქონება</a></div><small>© <span id="year"></span> KobuletiInfo.ge</small></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="app.js"></script></body></html>
